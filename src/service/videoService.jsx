@@ -7,7 +7,7 @@ export const fetchVideoData = async (inputUrl) => {
     throw new Error("No hay URL proporcionada");
   }
 
-  const url = `https://agricultural-anjela-ltasaycoqs-765b093c.koyeb.app/api/download?url=${encodeURIComponent(inputUrl)}`;
+  const url = `https://popular-mab-peru-luxury-c51d953b.cloud.mistral.run/api/download?url=${encodeURIComponent(inputUrl)}`;
 
   try {
     const response = await fetch(url);
